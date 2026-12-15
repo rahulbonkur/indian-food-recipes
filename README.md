@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&height=245&section=header&text=INDIAN%20FOOD%20%2F%2F%20RECIPE%20API&fontSize=32&fontColor=ffffff&fontAlignY=40&desc=PYTHON%20%E2%80%A2%20FLASK%20%E2%80%A2%20API%20ENGINEERING&descSize=13&descAlignY=60&animation=fadeIn&color=0:24100c,35:f97316,70:ec4899,100:fbbf24&stroke=f97316&strokeWidth=1" width="100%" alt="INDIAN FOOD // RECIPE API"/>
+![WEB APPLICATION](https://img.shields.io/badge/APPLICATION%2520ENGINEERING%2520%2F%252007-BE185D?style=flat-square&labelColor=111827)
 
-[![SOURCE](https://img.shields.io/badge/SOURCE%20CODE-0b1020?style=for-the-badge&logo=github&logoColor=fbbf24)](https://github.com/rahulbonkur/indian-food-recipes) &nbsp; [![ENGINEER](https://img.shields.io/badge/ENGINEER-RAHUL%20BONKUR-111827?style=for-the-badge&logo=github&logoColor=f97316)](https://github.com/rahulbonkur)
+# Indian Food Recipes API
+
+**PYTHON  ·  FLASK  ·  REST API**
+
+[Overview](#) &nbsp;·&nbsp; [Source code](https://github.com/rahulbonkur/indian-food-recipes) &nbsp;·&nbsp; [Author](https://github.com/rahulbonkur)
 
 </div>
 
