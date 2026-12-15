@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&section=header&text=INDIAN%20FOOD%20%2F%2F%20RECIPE%20API&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=PYTHON%20%20%E2%80%A2%20%20FLASK%20%20%E2%80%A2%20%20API%20ENGINEERING&descSize=14&descAlignY=58&animation=twinkling&color=0:050816,18:fb7185,48:f97316,78:a78bfa,100:090b1a&stroke=fb7185&strokeWidth=2" width="100%" alt="INDIAN FOOD // RECIPE API"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&height=245&section=header&text=INDIAN%20FOOD%20%2F%2F%20RECIPE%20API&fontSize=32&fontColor=ffffff&fontAlignY=40&desc=PYTHON%20%E2%80%A2%20FLASK%20%E2%80%A2%20API%20ENGINEERING&descSize=13&descAlignY=60&animation=fadeIn&color=0:24100c,35:f97316,70:ec4899,100:fbbf24&stroke=f97316&strokeWidth=1" width="100%" alt="INDIAN FOOD // RECIPE API"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=fb7185&center=true&vCenter=true&width=760&lines=PYTHON%20%20%E2%80%A2%20%20FLASK%20%20%E2%80%A2%20%20API%20ENGINEERING" alt="Animated project tagline"/>
-
-[![GitHub](https://img.shields.io/badge/OPEN%20SOURCE-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulbonkur/indian-food-recipes) [![Profile](https://img.shields.io/badge/ENGINEER-RAHUL%20BONKUR-111827?style=for-the-badge&logo=github&logoColor=fb7185)](https://github.com/rahulbonkur)
+[![SOURCE](https://img.shields.io/badge/SOURCE%20CODE-0b1020?style=for-the-badge&logo=github&logoColor=fbbf24)](https://github.com/rahulbonkur/indian-food-recipes) &nbsp; [![ENGINEER](https://img.shields.io/badge/ENGINEER-RAHUL%20BONKUR-111827?style=for-the-badge&logo=github&logoColor=f97316)](https://github.com/rahulbonkur)
 
 </div>
 
