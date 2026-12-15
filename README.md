@@ -1,4 +1,12 @@
-# Indian Food Recipes — Quick Meals for Everyday Cooking
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090d1a,50:172554,100:8b5cf6&text=INDIAN%20FOOD%20%2F%2F%20RECIPE%20API&fontColor=ffffff&fontSize=34&fontAlignY=40&desc=PYTHON%20%E2%80%A2%20FLASK%20%E2%80%A2%20REST%20API&descAlignY=60&animation=fadeIn&stroke=8b5cf6&strokeWidth=1" width="100%" alt="INDIAN FOOD // RECIPE API"/>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-rahulbonkur-0b1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulbonkur) [![Explore](https://img.shields.io/badge/EXPLORE-SOURCE%20CODE-111827?style=for-the-badge&logo=github&logoColor=8b5cf6)](https://github.com/rahulbonkur/indian-food-recipes)
+
+</div>
+
+---
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Framework-Flask-000000?logo=flask&logoColor=white)
