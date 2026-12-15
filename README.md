@@ -1,12 +1,8 @@
 <div align="center">
 
-![WEB APPLICATION](https://img.shields.io/badge/APPLICATION%2520ENGINEERING%2520%2F%252007-BE185D?style=flat-square&labelColor=111827)
+<img src="./assets/project-cover.svg" width="100%" alt="Recipe API platform"/>
 
-# Indian Food Recipes API
-
-**PYTHON  ·  FLASK  ·  REST API**
-
-[Overview](#) &nbsp;·&nbsp; [Source code](https://github.com/rahulbonkur/indian-food-recipes) &nbsp;·&nbsp; [Author](https://github.com/rahulbonkur)
+[ PROJECT OVERVIEW ](./) &nbsp; · &nbsp; [ SOURCE CODE ](https://github.com/rahulbonkur/indian-food-recipes) &nbsp; · &nbsp; [ AUTHOR ](https://github.com/rahulbonkur)
 
 </div>
 
@@ -93,3 +89,12 @@ curl http://127.0.0.1:5000/api/random
 
 ---
 Maintained by **Rahul Bonkur**.
+
+
+---
+
+<div align="center">
+
+<img src="./assets/project-footer.svg" width="100%" alt="Application engineering footer"/>
+
+</div>
