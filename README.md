@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/project-cover.svg" width="100%" alt="Recipe API platform"/>
+<img src="./assets/project-cover.gif" width="100%" alt="Recipe API platform"/>
 
 [ PROJECT OVERVIEW ](./) &nbsp; · &nbsp; [ SOURCE CODE ](https://github.com/rahulbonkur/indian-food-recipes) &nbsp; · &nbsp; [ AUTHOR ](https://github.com/rahulbonkur)
 
@@ -95,6 +95,6 @@ Maintained by **Rahul Bonkur**.
 
 <div align="center">
 
-<img src="./assets/project-footer.svg" width="100%" alt="Application engineering footer"/>
+<img src="./assets/project-footer.gif" width="100%" alt="Application engineering footer"/>
 
 </div>
